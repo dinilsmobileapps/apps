@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "downloadUrl": "",
+  "releaseNotes": "Initial Android release channel ready. First signed APK will be published by atax-remote-android CI.",
+  "sha256": "",
+  "mandatory": false,
+  "publishedAt": "2026-12-13T00:00:00Z"
+}
