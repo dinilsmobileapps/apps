@@ -1,9 +1,8 @@
 {
+  "versionName": "1.0",
   "versionCode": 1,
-  "versionName": "1.0.0",
-  "downloadUrl": "",
-  "releaseNotes": "Initial Android release channel ready. First signed APK will be published by atax-remote-android CI.",
-  "sha256": "",
-  "mandatory": false,
-  "publishedAt": "2026-12-13T00:00:00Z"
+  "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/v1.0/atax-remote-android-v1.0.apk",
+  "sha256": "3bb0dadb12680595f524a20ca90063812d83221afcd3fe03e0dd0f4324d7892e",
+  "releaseNotes": "ATAX Remote Android v1.0 (versionCode 1)",
+  "publishedAt": "2026-12-14T05:48:29Z"
 }
