@@ -1,8 +1,11 @@
 {
-  "version": "1.0.0",
-  "buildNumber": 1,
-  "downloadUrl": "",
-  "releaseNotes": "Initial iOS release channel ready. First build / TestFlight link will be published by atax-remote-ios CI.",
-  "sha256": "",
-  "publishedAt": "2026-12-13T00:00:00Z"
+  "version": "1.0.12",
+  "buildNumber": 12,
+  "releasedAt": "2026-12-14T06:43:01Z",
+  "notes": "Automated iOS build of ATAX Remote.",
+  "testFlightUrl": null,
+  "releasePageUrl": "https://github.com/dinilsmobileapps/apps/releases/tag/ios-v1.0.12-b12",
+  "ipaUrl": "https://github.com/dinilsmobileapps/apps/releases/download/ios-v1.0.12-b12/AtaxRemoteiOS-1.0.12-b12-unsigned.ipa",
+  "sha256": "e3220802657be817fa914df053c661d5a0e6a44e5955b8dc572a697ee4ca18a0",
+  "minimumOsVersion": "17.0"
 }
