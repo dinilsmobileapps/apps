@@ -1,8 +1,8 @@
 {
-  "versionName": "1.0",
-  "versionCode": 1,
-  "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/v1.0/atax-remote-android-v1.0.apk",
-  "sha256": "3bb0dadb12680595f524a20ca90063812d83221afcd3fe03e0dd0f4324d7892e",
-  "releaseNotes": "ATAX Remote Android v1.0 (versionCode 1)",
-  "publishedAt": "2026-12-14T05:48:29Z"
+  "versionName": "1.1.0",
+  "versionCode": 2,
+  "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/v1.1.0/atax-remote-android-v1.1.0.apk",
+  "sha256": "18a45280441753f90478420859a3ee1956a027b9b020969f186946a904e6d096",
+  "releaseNotes": "ATAX Remote Android v1.1.0 (versionCode 2) - Unified 5-section UI, workspace management, ATAX Theme Pack contract, and in-app self-updates.",
+  "publishedAt": "2026-12-15T15:59:09Z"
 }
