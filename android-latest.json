@@ -2,7 +2,7 @@
   "versionName": "1.2.0",
   "versionCode": 3,
   "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/v1.2.0/atax-remote-android-v1.2.0.apk",
-  "sha256": "4b83afc064249ba32d5a8c4b86d5695468db4a2ed984ea717ee7155516328bfe",
+  "sha256": "a42c128a04b95130ea07ba3ddd35e00ff23d915e5dccc4b13c170808089756f2",
   "releaseNotes": "ATAX Remote Android v1.2.0 (versionCode 3) - Signed non-debuggable release build with explicit in-app permissions disclosure.",
-  "publishedAt": "2026-12-15T18:56:28Z"
+  "publishedAt": "2026-12-16T09:05:19Z"
 }
