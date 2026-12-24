@@ -1,11 +1,11 @@
 {
-  "version": "1.0.21",
-  "buildNumber": 21,
-  "releasedAt": "2026-12-24T09:56:58Z",
+  "version": "1.0.22",
+  "buildNumber": 22,
+  "releasedAt": "2026-12-24T13:39:04Z",
   "notes": "Automated iOS build of ATAX Remote.",
   "testFlightUrl": null,
-  "releasePageUrl": "https://github.com/dinilsmobileapps/apps/releases/tag/ios-v1.0.21-b21",
-  "ipaUrl": "https://github.com/dinilsmobileapps/apps/releases/download/ios-v1.0.21-b21/AtaxRemoteiOS-1.0.21-b21-unsigned.ipa",
-  "sha256": "0694fb0ede575baff5c7352542cc8122b685af081ff7270a8d0df8b0696dfb66",
+  "releasePageUrl": "https://github.com/dinilsmobileapps/apps/releases/tag/ios-v1.0.22-b22",
+  "ipaUrl": "https://github.com/dinilsmobileapps/apps/releases/download/ios-v1.0.22-b22/AtaxRemoteiOS-1.0.22-b22-unsigned.ipa",
+  "sha256": "12aa188c4c10a89202c9ecaeaff2177c87553941164ad6b774a8c73bbd953040",
   "minimumOsVersion": "17.0"
 }
