@@ -2,7 +2,7 @@
   "versionName": "1.3.3",
   "versionCode": 9,
   "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/v1.3.3/atax-remote-android-v1.3.3.apk",
-  "sha256": "fd0bf5dc5daa96dd7ec06be3b0b630a8bcde1729f6b948c4a3155e6210f65f66",
+  "sha256": "342654798b324d2a89e526966f35e33a569c267a1ffd78b0822e56b7b9d73a44",
   "releaseNotes": "ATAX Remote Android v1.3.3 (versionCode 9) - Signed non-debuggable release build with explicit in-app permissions disclosure.",
-  "publishedAt": "2026-12-25T06:12:48Z"
+  "publishedAt": "2026-12-25T06:36:10Z"
 }
