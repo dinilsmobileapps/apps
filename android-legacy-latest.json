@@ -3,7 +3,7 @@
   "versionCode": 12,
   "minSdk": 21,
   "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/v1.3.6-legacy/atax-remote-android-legacy-v1.3.6-legacy.apk",
-  "sha256": "9bb52e30a6f81338f34797ea247e74d5994b60163505cee7bf457acf350e8a95",
+  "sha256": "02409879fc8e8ac38a10116f0ca80ea98481ad9c80f5aefb799df6c9dd95ddb1",
   "releaseNotes": "ATAX Remote Android Legacy v1.3.6-legacy (versionCode 12, minSdk 21 / Android 5.0+ Moto G) - Signed non-debuggable release build with Cosmic Constellation UI and Conscrypt TLS 1.2.",
-  "publishedAt": "2026-12-25T05:42:17Z"
+  "publishedAt": "2026-12-25T05:59:13Z"
 }
