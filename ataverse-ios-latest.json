@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "buildNumber": 8,
-  "releasedAt": "2027-01-01T10:24:08Z",
-  "notes": "ATAVERSE Remote iOS v1.0.0 - shared ATAVERSE UI + Blood on-device workflow bridge + Direct MCP",
+  "buildNumber": 9,
+  "releasedAt": "2027-01-01T10:26:20Z",
+  "notes": "ATAVERSE Remote iOS v1.0.0 initial release.",
   "testFlightUrl": null,
-  "releasePageUrl": "https://github.com/dinilsmobileapps/apps/releases/tag/ataverse-ios-v1.0.0-b8",
-  "ipaUrl": "https://github.com/dinilsmobileapps/apps/releases/download/ataverse-ios-v1.0.0-b8/AtaverseRemoteiOS-1.0.0-b8-unsigned.ipa",
-  "sha256": "a5a45e02fcc28decd222ada39e30e9c9cd79af11698b592217506d6aa3b75c0a",
+  "releasePageUrl": "https://github.com/dinilsmobileapps/apps/releases/tag/ataverse-ios-v1.0.0-b9",
+  "ipaUrl": "https://github.com/dinilsmobileapps/apps/releases/download/ataverse-ios-v1.0.0-b9/AtaverseRemoteiOS-1.0.0-b9-unsigned.ipa",
+  "sha256": "e3452a5ad14e3b000589b18ee04af1a6856ef1124ab87f032df757a445e01b7b",
   "minimumOsVersion": "17.0"
 }
