@@ -2,7 +2,7 @@
   "versionName": "1.0.0",
   "versionCode": 1,
   "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/ataverse-android-v1.0.0/ataverse-remote-android-ataverse-android-v1.0.0.apk",
-  "sha256": "395d86d6c8c64d9dc9dfdc94a7a5bca93653916e8997b563b283e4ff2820de0a",
+  "sha256": "19794e0df86fe9a8df9a72fe0e76d452dfda31ec2efc16db6bd67ccc436045ad",
   "releaseNotes": "ATAVERSE Remote Android ataverse-android-v1.0.0 (versionCode 1) - Signed non-debuggable release build hosting shared ATAVERSE UI + Blood on-device workflow bridge + Direct MCP.",
-  "publishedAt": "2027-01-01T10:36:37Z"
+  "publishedAt": "2027-01-01T11:20:13Z"
 }
