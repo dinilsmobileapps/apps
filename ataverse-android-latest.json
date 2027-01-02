@@ -1,9 +1,9 @@
 {
-  "versionName": "1.2.0",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/ataverse-android-v1.2.0/ataverse-remote-android-ataverse-android-v1.2.0.apk",
-  "sha256": "8fab70e562bf2ddc5efcc650f971ce846523e8ba3c4078a76d069af589d7981a",
-  "releaseNotes": "ATAVERSE Remote Android ataverse-android-v1.2.0 (versionCode 4) - Signed non-debuggable release build hosting shared ATAVERSE UI + Blood v0.0.26 backend + zero-proxy Direct MCP + Agora participant scope + Email Cloud MCP unlock.",
-  "publishedAt": "2027-01-02T09:01:41Z",
+  "versionName": "1.3.0",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/dinilsmobileapps/apps/releases/download/ataverse-android-v1.3.0/ataverse-remote-android-ataverse-android-v1.3.0.apk",
+  "sha256": "1b0db042786d5bac8113c6391643471fd2fec159e7b951cf70efefceb05ad1d8",
+  "releaseNotes": "ATAVERSE Remote Android ataverse-android-v1.3.0 (versionCode 5) - Signed non-debuggable release build hosting shared ATAVERSE UI + Blood v0.0.26 backend + zero-proxy Direct MCP + Agora participant scope + Email Cloud MCP unlock.",
+  "publishedAt": "2027-01-02T09:32:57Z",
   "backend": "blood"
 }
